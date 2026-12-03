@@ -232,7 +232,7 @@ services:
       - ./rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
 
   redis:
-    image: redis:8.10.3
+    image: redis:8.12.0
     healthcheck:
       test: ["CMD", "redis-cli", "-e", "ping"]
       interval: 60s
