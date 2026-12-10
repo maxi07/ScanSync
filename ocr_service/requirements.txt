@@ -1,2 +1,2 @@
-pika==1.4.4
-ocrmypdf==17.13.0
+pika==1.5.1
+ocrmypdf==17.15.1
