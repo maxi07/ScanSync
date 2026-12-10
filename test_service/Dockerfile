@@ -1,4 +1,4 @@
-FROM selenium/standalone-chromium:4.52.0
+FROM selenium/standalone-chromium:156.0.8078.108
 
 # Switch to the root user to install dependencies
 USER root
