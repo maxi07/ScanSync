@@ -212,7 +212,7 @@ services:
       - app-network
 
   rabbitmq:
-    image: "rabbitmq:4.4.0-management"
+    image: "rabbitmq:4.4.1-management"
     restart: unless-stopped
     container_name: "rabbitmq"
     environment:
@@ -232,7 +232,7 @@ services:
       - ./rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf:ro
 
   redis:
-    image: redis:8.10.3
+    image: redis:8.12.2
     healthcheck:
       test: ["CMD", "redis-cli", "-e", "ping"]
       interval: 60s
